@@ -1,4 +1,4 @@
-#The CardiacRecorder wiki!
+# The CardiacRecorder wiki!
 
 This medical app keeps track of one's blood pressure and heart rate. This app will be very helpful in order to maintaining good health.
 
